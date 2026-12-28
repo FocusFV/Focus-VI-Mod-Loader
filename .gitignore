@@ -1,0 +1,26 @@
+# Build output
+FocusVI-autonomous.exe
+Focus VI Mod Loader.exe
+Focus VI Mod Loader.zip
+dist/
+bin/
+obj/
+
+# Vendor / embedded third-party binaries and graphic assets (not versioned)
+vendor/
+vendor-embed/
+*.dll
+*.dll.gz
+*.exe.gz
+logo*.png
+logo*.gif
+logo*.ico
+signature.png
+
+# Local app data / temporaries
+work/
+cache/
+installed-thumbs/
+*.focusvi-new
+*.bak-focusvi-*
+INFORME.txt
